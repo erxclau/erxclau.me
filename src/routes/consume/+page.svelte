@@ -641,6 +641,16 @@
 					date: 2026,
 					items: [
 						{
+							name: 'Wildwood',
+							startDate: new TemporalDate(2026, 11, 15),
+							finishDate: new TemporalDate(2026, 11, 15),
+							notes: 'At AMC Tysons Corner 16 with Aadit and Yutao',
+							thoughts: `Insane way to open. Very impressive combination of stop 
+							motion and animation. Ever so slightly distracting jittering and 
+							lighting flickers. The connection between Prue’s parents and 
+							the Dowager Governess felt silly.`
+						},
+						{
 							name: 'You Can See Everything',
 							startDate: new TemporalDate(2026, 10, 25),
 							finishDate: new TemporalDate(2026, 10, 25),
