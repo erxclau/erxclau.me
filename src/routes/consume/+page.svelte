@@ -128,7 +128,8 @@
 							authors: ['Robert Caro'],
 							startDate: new TemporalPartialDate(2026, 1),
 							finishDate: new TemporalDate(2026, 12, 28),
-							notes: 'Gift from Irena'
+							notes: 'Gift from Irena',
+							highlight: true
 						},
 						{
 							name: 'Taiwan Travelogue',
