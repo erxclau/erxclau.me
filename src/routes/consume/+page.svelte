@@ -118,18 +118,18 @@
 			lists: [
 				{
 					date: 'Current',
+					items: []
+				},
+				{
+					date: 2026,
 					items: [
 						{
 							name: 'The Power Broker',
 							authors: ['Robert Caro'],
 							startDate: new TemporalPartialDate(2026, 1),
+							finishDate: new TemporalDate(2026, 12, 28),
 							notes: 'Gift from Irena'
-						}
-					]
-				},
-				{
-					date: 2026,
-					items: [
+						},
 						{
 							name: 'Taiwan Travelogue',
 							authors: ['Yáng Shuāng-Zǐ', 'Lin King'],
@@ -640,6 +640,18 @@
 				{
 					date: 2026,
 					items: [
+						{
+							name: 'Avengers: Doomsday',
+							startDate: new TemporalDate(2026, 12, 27),
+							finishDate: new TemporalDate(2026, 12, 27),
+							notes: 'At AMC Empire 25 with Arun and Ayan'
+						},
+						{
+							name: 'Howl’s Moving Castle',
+							startDate: new TemporalDate(2026, 12, 11),
+							finishDate: new TemporalDate(2026, 12, 13),
+							notes: `On HBO Max; with Josh and Marie`
+						},
 						{
 							name: 'Wildwood',
 							startDate: new TemporalDate(2026, 11, 15),
@@ -1812,6 +1824,11 @@
 				{
 					date: 'Current',
 					items: [
+						{
+							name: 'Succession',
+							notes: 'On HBO Max; with Kay',
+							startDate: new TemporalDate(2026, 11, 18)
+						},
 						{
 							name: 'Industry',
 							notes: 'On HBO Max; with Josh',
