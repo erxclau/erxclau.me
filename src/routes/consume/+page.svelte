@@ -645,7 +645,9 @@
 							name: 'Avengers: Doomsday',
 							startDate: new TemporalDate(2026, 12, 27),
 							finishDate: new TemporalDate(2026, 12, 27),
-							notes: 'At AMC Empire 25 with Arun and Ayan'
+							notes: 'At AMC Empire 25 with Arun and Ayan',
+							thoughts:
+								'Disjointed. Meaninglessness. Waste of a summer. Rowdy kids in the theater. They should have cast Robert Pattinson.'
 						},
 						{
 							name: 'Howl’s Moving Castle',
